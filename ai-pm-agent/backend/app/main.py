@@ -1,3 +1,4 @@
+import utils.session
 from fastapi import FastAPI
 from .routers import analyze, transcript, tavily
 from fastapi.middleware.cors import CORSMiddleware
